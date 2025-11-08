@@ -1,0 +1,32 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f0e0;
+  }
+  
+  .hero {
+    background-color: #4d4946; /* Sage Green */
+    height: 90vh;
+    background-image: url('https://i.imgur.com/Mo7fQ4f.png'); /* Replace with relevant */
+    background-size: cover;
+    background-position: center right;
+  }
+  
+  .card {
+    border: none;
+    transition: transform 0.3s;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .btn-dark {
+    background-color: #373636;
+    border: none;
+  }
+  
+  .btn-dark:hover {
+    background-color: #2e4b40;
+  }
+  
+  
